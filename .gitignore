@@ -179,3 +179,8 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+*.npy
+*.h5
+.DS_Store
+ccfdat_xshooter.npz
+ccfdat_vis_xshooter.npz
